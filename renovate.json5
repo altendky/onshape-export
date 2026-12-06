@@ -23,7 +23,7 @@
   },
 
   "constraints": {
-    "mise": "v2026.12.3"
+    "mise": "v2026.12.4"
   },
 
   // Manage the development toolchain separately from the manual Rust MSRV.
