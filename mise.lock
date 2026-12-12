@@ -86,50 +86,50 @@ url_api = "https://api.github.com/repos/hadolint/hadolint/releases/assets/845529
 provenance = "github-attestations"
 
 [[tools."aqua:superfly/flyctl"]]
-version = "0.5.31"
+version = "0.5.32"
 backend = "aqua:superfly/flyctl"
 
 [tools."aqua:superfly/flyctl"."platforms.linux-arm64"]
-checksum = "sha256:0b973f62dee9fbc15e5396f9299cbb70c3a4a844f62de258cea2de5d78c93b62"
+checksum = "sha256:786f11b3d7d357abe10c5d7bef27165ee161361f60c89be2447d91851899ad69"
 checksum_source = "mise-versions"
-url = "https://github.com/superfly/flyctl/releases/download/v0.5.31/flyctl_0.5.31_Linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/861902818"
+url = "https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_Linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/867840504"
 
 [tools."aqua:superfly/flyctl"."platforms.linux-arm64-musl"]
-checksum = "sha256:0b973f62dee9fbc15e5396f9299cbb70c3a4a844f62de258cea2de5d78c93b62"
+checksum = "sha256:786f11b3d7d357abe10c5d7bef27165ee161361f60c89be2447d91851899ad69"
 checksum_source = "mise-versions"
-url = "https://github.com/superfly/flyctl/releases/download/v0.5.31/flyctl_0.5.31_Linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/861902818"
+url = "https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_Linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/867840504"
 
 [tools."aqua:superfly/flyctl"."platforms.linux-x64"]
-checksum = "sha256:12df9f489c830da10c9f762de65a65b2a5738635b836acae5d63bdee19d640bb"
+checksum = "sha256:02a3265d23692f611ab0273b73626001af8abbd1a29a298a7d325f301b65bc00"
 checksum_source = "mise-versions"
-url = "https://github.com/superfly/flyctl/releases/download/v0.5.31/flyctl_0.5.31_Linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/861902819"
+url = "https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_Linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/867840498"
 
 [tools."aqua:superfly/flyctl"."platforms.linux-x64-musl"]
-checksum = "sha256:12df9f489c830da10c9f762de65a65b2a5738635b836acae5d63bdee19d640bb"
+checksum = "sha256:02a3265d23692f611ab0273b73626001af8abbd1a29a298a7d325f301b65bc00"
 checksum_source = "mise-versions"
-url = "https://github.com/superfly/flyctl/releases/download/v0.5.31/flyctl_0.5.31_Linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/861902819"
+url = "https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_Linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/867840498"
 
 [tools."aqua:superfly/flyctl"."platforms.macos-arm64"]
-checksum = "sha256:31a0b6ee8ce7c7a8726cb52ce4c7cdff5b65a2b001d13069b12b7b8fd2a75ea9"
+checksum = "sha256:475afb1a01ad3a675051810529c5929d0efa84e17049731526db9c0269e772f6"
 checksum_source = "mise-versions"
-url = "https://github.com/superfly/flyctl/releases/download/v0.5.31/flyctl_0.5.31_macOS_arm64.tar.gz"
-url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/861902820"
+url = "https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_macOS_arm64.tar.gz"
+url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/867840507"
 
 [tools."aqua:superfly/flyctl"."platforms.macos-x64"]
-checksum = "sha256:2e7fc462f412a1e63c8e31d2cf981d1abf387fbd538df376baca1df5048da0ce"
+checksum = "sha256:16b57cb5b22ccf8aaa73d1b39091ae6a5d2df514d3d99378600d5a23b9fd0596"
 checksum_source = "mise-versions"
-url = "https://github.com/superfly/flyctl/releases/download/v0.5.31/flyctl_0.5.31_macOS_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/861902815"
+url = "https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_macOS_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/867840509"
 
 [tools."aqua:superfly/flyctl"."platforms.windows-x64"]
-checksum = "sha256:ee72b20e4d6bce88ce20769ce6a019eb2ce32b281490e454a066162bedfee08f"
+checksum = "sha256:640c0d07d51f22758bc4fd2174054b4dabcac99c9209a42a230b0104fa5ee64e"
 checksum_source = "mise-versions"
-url = "https://github.com/superfly/flyctl/releases/download/v0.5.31/flyctl_0.5.31_Windows_x86_64.zip"
-url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/861902993"
+url = "https://github.com/superfly/flyctl/releases/download/v0.5.32/flyctl_0.5.32_Windows_x86_64.zip"
+url_api = "https://api.github.com/repos/superfly/flyctl/releases/assets/867840687"
 
 [[tools.cargo-binstall]]
 version = "1.29.0"
