@@ -14,7 +14,7 @@ repos:
       - id: gitleaks-docker
 
   - repo: https://github.com/semgrep/pre-commit
-    rev: v1.189.0
+    rev: v1.190.0
     hooks:
       - id: semgrep
         args:
@@ -30,9 +30,10 @@ repos:
       - id: typos
 
   - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.24.2
+    rev: v0.25.0
     hooks:
       - id: markdownlint-cli2
+        language_version: "24.21.0"
 
   - repo: https://github.com/lycheeverse/lychee
     rev: lychee-v0.24.0

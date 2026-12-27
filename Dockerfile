@@ -9,8 +9,9 @@ RUN cargo build --release --locked
 FROM builder AS package-test-builder
 
 RUN cargo test --release --locked --all-features --no-run \
-    && find /app/target/release/deps -maxdepth 1 -type f -executable -name 'onshape_export-*' \
-        -exec cp {} /app/package-tests \;
+        --message-format=json-render-diagnostics > /tmp/package-tests.json \
+    && cp "$(sed -nE 's/.*"test":true\}.*"executable":"([^"]*)".*/\1/p' /tmp/package-tests.json)" \
+        /app/package-tests
 
 FROM debian:bookworm-slim AS generator
 

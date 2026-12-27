@@ -34,7 +34,8 @@ Configured tools include:
 - `cargo:mdbook` for documentation builds and tests.
 - `cargo:lychee` for Markdown link checking.
 - `github:nextest-rs/nextest` for Rust test execution.
-- `aqua:EmbarkStudios/cargo-deny` for Rust dependency policy checks.
+- `cargo:cargo-deny` for Rust dependency policy checks. The Cargo backend can
+  build the tool on Intel macOS, where the release has no prebuilt archive.
 - `aqua:hadolint/hadolint` for Dockerfile linting.
 - `aqua:superfly/flyctl` for Fly operations.
 
