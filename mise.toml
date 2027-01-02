@@ -11,7 +11,7 @@ python = "3.14.11"
 "aqua:hadolint/hadolint" = "2.20.0"
 "github:nextest-rs/nextest" = { version = "0.9.155", version_prefix = "cargo-nextest-" }
 cargo-binstall = "1.31.0"
-"cargo:lychee" = "0.24.2"
+"cargo:lychee" = "0.25.0"
 "cargo:mdbook" = "0.5.4"
 "aqua:superfly/flyctl" = "0.5.46"
 
